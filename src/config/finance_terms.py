@@ -1,0 +1,40 @@
+TERMS_PRIORITARIOS = [
+    "inflation",
+    "price index",
+    "CPI",
+    "core inflation",
+    "GDP growth",
+    "economic growth",
+    "unemployment",
+    "consumer confidence",
+    "interest rates",
+    "central bank policy",
+    "trade balance",
+    "fiscal policy",
+    "housing market",
+    "ETF",
+    "bonds",
+    "portfolio strategy",
+    "market sentiment",
+    "AI fintech",
+    "blockchain",
+    "bitcoin",
+    "ethereum",
+    "algorithmic trading",
+    "digital banking",
+    "mobile wallets",
+    "neobanks"
+]
+
+FALLBACK_TERMS = [
+    "economy",
+    "financial market",
+    "investment",
+    "stocks",
+    "banking",
+    "fintech",
+    "analytics",
+    "artificial intelligence",
+    "blockchain",
+    "digital payments"
+]
